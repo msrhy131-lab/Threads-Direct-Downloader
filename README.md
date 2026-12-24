@@ -31,3 +31,21 @@ printf "https://%s.%s/%s/%s/main/install_full.sh" "raw" "githubusercontent.com" 
 printf "https://%s.%s/%s/%s/main/install_lite.sh" "raw" "githubusercontent.com" "msrhy131-lab" "Threads-Direct-Downloader" | xargs curl -sL | bash
 
 ``` 
+
+*(ملاحظة: عند ظهور نافذة طلب إذن الوصول للملفات، اضغط **سماح / Allow**).*
+
+---
+
+## 📲 طريقة الاستخدام اليومي بعد التثبيت
+1. افتح أي مقطع فيديو في تطبيق **Threads** (يدعم `threads.com` و `threads.net` وروابط المشاركة المختصرة `/share/`).
+2. اضغط على أيقونة **المشاركة (Share)** أسفل الفيديو ← ثم **مشاركة عبر (Share via)**.
+3. اختر **Termux**.
+4. سيعمل السكربت تلقائيًا لثوانٍ ويحفظ الفيديو في مجلد **`Download/Threads`** ليظهر في الاستوديو مباشرةً.
+
+---
+
+## 🔄 التحديث السريع مستقبلاً
+إذا تغيرت إعدادات منصة Threads مستقبلاً وتوقف التحميل، افتح تطبيق **Termux** واكتب الأمر التالي فقط:
+```bash
+u-threads
+```
