@@ -25,4 +25,9 @@ printf "https://%s.%s/%s/%s/main/install_full.sh" "raw" "githubusercontent.com" 
 
 ``` 
 
+### 🔹 ثانياً (II): تثبيت النسخة الخفيفة (`Lite Edition`)
+انسخ الأمر التالي بالكامل والصقه في **Termux** ثم اضغط **Enter**:
+```bash
+printf "https://%s.%s/%s/%s/main/install_lite.sh" "raw" "githubusercontent.com" "msrhy131-lab" "Threads-Direct-Downloader" | xargs curl -sL | bash
 
+``` 
