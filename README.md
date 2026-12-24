@@ -46,5 +46,5 @@ printf "https://%s.%s/%s/%s/main/install_lite.sh" "raw" "githubusercontent.com" 
 ## 🔄 التحديث السريع مستقبلاً
 إذا تغيرت إعدادات منصة Threads مستقبلاً، افتح تطبيق **Termux** واكتب الأمر التالي فقط:
 ```bash
-uu-threads
+u-threads
 ```
