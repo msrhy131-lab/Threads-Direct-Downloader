@@ -22,3 +22,29 @@
 انسخ الأمر التالي بالكامل والصقه في **Termux** ثم اضغط **Enter**:
 ```bash
 printf "https://%s.%s/%s/%s/main/install_full.sh" "raw" "githubusercontent.com" "msrhy131-lab" "Threads-Direct-Downloader" | xargs curl -sL | bash
+```
+### 🔹 ثانياً (II): تثبيت النسخة الخفيفة (`Lite Edition`)
+انسخ الأمر التالي بالكامل والصقه في **Termux** ثم اضغط **Enter**:
+```bash
+printf "https://%s.%s/%s/%s/main/install_lite.sh" "raw" "githubusercontent.com" "msrhy131-lab" "Threads-Direct-Downloader" | xargs curl -sL | bash
+```
+
+*(ملاحظة: عند ظهور نافذة طلب إذن الوصول للملفات، اضغط **سماح / Allow**).*
+
+---
+
+## 📲 طريقة الاستخدام اليومي بعد التثبيت
+1. افتح أي منشور أو فيديو في تطبيق **Threads** (يدعم `threads.com` و `threads.net` وروابط المشاركة المختصرة `/share/`).
+2. اضغط على أيقونة **المشاركة (Share)** ← ثم **مشاركة عبر (Share via)** ← اختر **Termux**.
+3. ستظهر لك قائمة تفاعلية لاختيار ما تريد استخلاصه:
+   * **`1`** لحفظ الفيديو كاملاً في مجلد: `Download/Threads/Video`
+   * **`2`** لاستخلاص الصوت فقط بصيغة **MP3** في مجلد: `Download/Threads/Audio` *(في النسخة الكاملة)*
+   * **`3`** لاستخراج الصور أو الفيديو الصامت بدون صوت في مجلد: `Download/Threads/Images`
+
+---
+
+## 🔄 التحديث السريع مستقبلاً
+إذا تغيرت إعدادات منصة Threads مستقبلاً، افتح تطبيق **Termux** واكتب الأمر التالي فقط:
+```bash
+uu-threads
+```
